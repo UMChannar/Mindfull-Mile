@@ -1,0 +1,38 @@
+[
+  {
+    "id": "session-evening-unwind",
+    "title": "Unwinding the Day",
+    "category": "Evening",
+    "durationSec": 300,
+    "narrator": "Clara Lindholm",
+    "audioAsset": "assets/audio/session_calm.wav",
+    "rings": 5
+  },
+  {
+    "id": "session-deep-rest",
+    "title": "Deep Rest Preparation",
+    "category": "Sleep",
+    "durationSec": 600,
+    "narrator": "Matteo Conti",
+    "audioAsset": "assets/audio/session_sleep.wav",
+    "rings": 7
+  },
+  {
+    "id": "session-single-focus",
+    "title": "Single-Point Focus",
+    "category": "Clarity",
+    "durationSec": 420,
+    "narrator": "Clara Lindholm",
+    "audioAsset": "assets/audio/session_focus.wav",
+    "rings": 4
+  },
+  {
+    "id": "session-body-scan",
+    "title": "Release Tension",
+    "category": "Body Scan",
+    "durationSec": 480,
+    "narrator": "Nadia Rossi",
+    "audioAsset": "assets/audio/session_calm.wav",
+    "rings": 6
+  }
+]
