@@ -1,0 +1,105 @@
+{
+  "@@locale": "en",
+  "appTitle": "Mindfull Mile",
+  "navToday": "Today",
+  "navHabits": "Habits",
+  "navBreathe": "Breathe",
+  "navListen": "Listen",
+  "navMood": "Mood",
+  "onboardingBrand": "MINDFULL MILE",
+  "onboardingHeadline": "A quieter way\nto move through\nyour day.",
+  "onboardingSubtitle": "Daily rituals, paced breathing, mood reflections, and calm audio — stored privately on your device.",
+  "onboardingBegin": "Begin",
+  "onboardingSkip": "Skip setup",
+  "onboardingIntentionEyebrow": "02 / INTENTION",
+  "onboardingIntentionTitle": "What would you like\nmore of?",
+  "onboardingCadenceEyebrow": "03 / CADENCE",
+  "onboardingCadenceTitle": "Your starter routine\nis ready.",
+  "onboardingDailyCheckIn": "Daily check-in",
+  "onboardingIncludedRituals": "INCLUDED RITUALS",
+  "onboardingBack": "Back",
+  "onboardingContinue": "Continue",
+  "onboardingEnter": "Enter Mindfull Mile",
+  "greetingMorning": "Good morning,\n{name}",
+  "@greetingMorning": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "greetingAfternoon": "Good afternoon,\n{name}",
+  "@greetingAfternoon": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "greetingEvening": "Good evening,\n{name}",
+  "@greetingEvening": {
+    "placeholders": {
+      "name": { "type": "String" }
+    }
+  },
+  "todaysPace": "TODAY'S PACE",
+  "ritualsCompleteCount": "{done} of {total} rituals complete",
+  "@ritualsCompleteCount": {
+    "placeholders": {
+      "done": { "type": "int" },
+      "total": { "type": "int" }
+    }
+  },
+  "mindfulMinutesLogged": "{minutes} mindful minutes logged",
+  "@mindfulMinutesLogged": {
+    "placeholders": {
+      "minutes": { "type": "int" }
+    }
+  },
+  "checkInLabel": "CHECK-IN",
+  "checkInPrompt": "How do you feel?",
+  "checkInRecorded": "Recorded",
+  "ritualsLabel": "RITUALS",
+  "tapRowForDetail": "Tap row for history",
+  "recommendedAudio": "RECOMMENDED AUDIO",
+  "dailyAffirmation": "“Quiet the mind, and the soul will speak.”",
+  "consistencyEyebrow": "CONSISTENCY",
+  "dailyRitualsTitle": "Daily Rituals",
+  "newHabitButton": "+ New",
+  "createHabitTitle": "New Ritual",
+  "habitNameLabel": "Ritual name",
+  "habitNameHint": "e.g. Evening Journal",
+  "habitTypeCheck": "Check",
+  "habitTypeCount": "Count",
+  "habitTargetLabel": "Daily target",
+  "habitUnitLabel": "Unit",
+  "save": "Save",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "ritualHistoryTitle": "RITUAL HISTORY",
+  "currentStreakLabel": "CURRENT",
+  "bestStreakLabel": "BEST",
+  "thirtyDayLabel": "30-DAY",
+  "twelveWeekHeatmap": "12-WEEK HEATMAP",
+  "pacedBreathEyebrow": "PACED BREATH",
+  "breathPause": "Pause",
+  "breathResume": "Resume",
+  "breathStart": "Start",
+  "breathReset": "Reset",
+  "breathSessionSaved": "Breathing session logged (+{minutes} min)",
+  "@breathSessionSaved": {
+    "placeholders": {
+      "minutes": { "type": "int" }
+    }
+  },
+  "audioLibraryEyebrow": "AUDIO LIBRARY",
+  "guidedSessionsTitle": "Guided Sessions",
+  "ambientMixLabel": "AMBIENT MIX",
+  "reflectionEyebrow": "REFLECTION",
+  "moodAndPatternsTitle": "Mood & Patterns",
+  "saveEntryButton": "Save Entry",
+  "trajectoryLabel": "TRAJECTORY",
+  "moodSavedToast": "Mood recorded",
+  "retry": "Retry",
+  "emptyHabitsTitle": "No rituals yet",
+  "emptyHabitsSubtitle": "Start with one small daily habit you can keep effortlessly.",
+  "emptyMoodTitle": "No mood entries yet",
+  "emptyMoodSubtitle": "Log how you feel to uncover gentle patterns over time.",
+  "switchThemeTooltip": "Switch theme"
+}
